@@ -1,0 +1,37 @@
+/* Розміщення файлу: frontend/src/index.css */
+
+@import "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1";
+@import "tailwindcss";
+
+:root {
+  --color-background: #f9f9ff;
+  --color-primary: #005bbf;
+  --color-primary-container: #1a73e8;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container: #ecedf7;
+  --color-secondary: #5b5f64;
+  --color-outline-variant: #c1c6d6;
+  --color-on-surface: #191c23;
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  .resume-print-target, .resume-print-target * {
+    visibility: visible;
+  }
+  .resume-print-target {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+  }
+  @page {
+    size: A4;
+    margin: 20mm 15mm 20mm 15mm;
+  }
+}
